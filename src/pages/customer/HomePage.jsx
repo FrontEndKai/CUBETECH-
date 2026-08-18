@@ -46,8 +46,8 @@ const HomePage = () => {
 
             <div className="hero-image-wrapper">
               <img
-                src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&auto=format&fit=crop&q=80"
-                alt="Honokai Premium Gear"
+                src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&auto=format&fit=crop&q=80"
+                alt="Honokai Lifestyle Gear"
                 className="hero-img"
               />
             </div>
